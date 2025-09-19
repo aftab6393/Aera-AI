@@ -6,7 +6,9 @@
     "start": "expo start",
     "android": "expo run:android",
     "ios": "expo run:ios",
-    "web": "expo start --web"
+    "web": "expo start --web",
+    "build-web": "expo build:web",
+    "serve-web": "serve -s web-build"
   },
   "dependencies": {
     "@google/generative-ai": "^0.24.1",
@@ -37,7 +39,8 @@
     "react-native-web": "~0.19.10",
     "react-navigation": "^4.4.4",
     "react-navigation-stack": "^2.10.4",
-    "tailwindcss": "^3.4.14"
+    "tailwindcss": "^3.4.14",
+    "serve": "^14.2.0"
   },
   "devDependencies": {
     "@babel/core": "^7.20.0",
