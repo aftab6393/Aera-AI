@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AERA AI</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 {
+      color: #333;
+    }
+    textarea {
+      width: 80%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      margin-top: 15px;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: #007bff;
+      border: none;
+      border-radius: 8px;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+    #aiResponse {
+      margin-top: 20px;
+      padding: 15px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      width: 80%;
+      margin-left: auto;
+      margin-right: auto;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+  <h1>💬 Ask AERA AI</h1>
+
+  <textarea
+    id="userInput"
+    placeholder="Type your medical/first aid question..."
+    rows="4"
+  ></textarea>
+  <br />
+  <button id="askButton">Ask AERA </button>
+
+  <div id="aiResponse">Response will appear here...</div>
+
+  <script>
+    document.getElementById("askButton").addEventListener("click", async () => {
+      const userInput = document.getElementById("userInput").value.trim();
+      const aiResponseDiv = document.getElementById("aiResponse");
+
+      if (!userInput) {
+        aiResponseDiv.innerHTML = "⚠️ Please type a question first.";
+        return;
+      }
+
+      aiResponseDiv.innerHTML = "⏳ Thinking...";
+
+      try {
+        const response = await fetch("http://localhost:5000/ask", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ question: userInput }),
+        });
+
+        const data = await response.json();
+        aiResponseDiv.innerHTML = data.answer || "❌ No response received.";
+      } catch (error) {
+        aiResponseDiv.innerHTML = "🚨 Failed to connect to backend.";
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "en": {
+    "fever": "🤒 For fever: rest, drink fluids, and take paracetamol if needed. Visit a doctor if persistent.",
+    "diabetes": "🍎 Diabetes care: Eat balanced meals, exercise regularly, and monitor your blood sugar.",
+    "heart attack": "🚨 Symptoms: chest pain, shortness of breath, sweating. Call emergency services immediately!",
+    "vaccination": "💉 Vaccination helps prevent diseases. Check nearby health centers for availability."
+  },
+  "hi": {
+    "fever": "🤒 बुखार के लिए: आराम करें, तरल पिएं और ज़रूरत पड़ने पर पैरासिटामोल लें। लगातार रहने पर डॉक्टर से मिलें।",
+    "diabetes": "🍎 मधुमेह देखभाल: संतुलित भोजन करें, नियमित व्यायाम करें और रक्त शर्करा की निगरानी करें।",
+    "heart attack": "🚨 लक्षण: सीने में दर्द, सांस लेने में तकलीफ़, पसीना। तुरंत आपातकालीन सेवा बुलाएँ!",
+    "vaccination": "💉 टीकाकरण बीमारियों से बचाव करता है। नज़दीकी स्वास्थ्य केंद्र पर उपलब्धता जांचें।"
+  },
+  "or": {
+    "fever": "🤒 ଜ୍ୱର ପାଇଁ: ବିଶ୍ରାମ କରନ୍ତୁ, ପାଣି ପିୟନ୍ତୁ, ଆବଶ୍ୟକତାରେ ପ୍ୟାରାସିଟାମଲ୍ ନିଅନ୍ତୁ। ଲମ୍ବା ସମୟ ରହିଲେ ଡାକ୍ତରଙ୍କୁ ଦେଖାନ୍ତୁ।",
+    "diabetes": "🍎 ଡାୟାବେଟିସ୍: ସନ୍ତୁଳିତ ଖାଦ୍ୟ, ନିୟମିତ ବ୍ୟାୟାମ ଏବଂ ରକ୍ତ ସକ୍କରାର ନିରୀକ୍ଷଣ କରନ୍ତୁ।",
+    "heart attack": "🚨 ଲକ୍ଷଣ: ଛାତିରେ ବେଦନା, ସ୍ୱାସ୍-ପ୍ରଶ୍ୱାସର ସମସ୍ୟା, ଘାମ। ସତେଜ ଏମର୍ଜେନ୍ସି ସେବାକୁ ଡାକନ୍ତୁ!",
+    "vaccination": "💉 ଟୀକାକରଣ ରୋଗରୁ ସୁରକ୍ଷା କରେ। ନିକଟସ୍ଥ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ରରେ ଯାଇ ଉପଲବ୍ଧତା ଯାଞ୍ଚ କରନ୍ତୁ।"
+  }
+}
